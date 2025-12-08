@@ -31,3 +31,9 @@ her bir commit, o anki sürümünde olan değişikleri temsil eden mesaja ihtiya
 ## ANLIK GİT DURUMUNU GÖRME
 
 > git status
+
+
+## COMMİT TARİHÇESİNİ GÖRME
+
+>git log
+
