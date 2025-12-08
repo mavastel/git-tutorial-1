@@ -51,3 +51,20 @@ her bir commit, o anki sürümünde olan değişikleri temsil eden mesaja ihtiya
 
 >git log
 
+
+
+
+
+
+<!-- * ORTA SEVİYE KOMUTLAR -->
+
+Öncelikle gidilecek commit in ID sine ihtiyaç var.
+
+>git log
+
+ile önceki commitleri görüp istediğimiz ID leri kopyalarız.
+
+Ardından bu commitlere geri dönmek için
+> git checkout commit-id
+
+<!-- ! git log yapınca çıkanlardan sonra bir şeyler yazdırmıyor end RETURN falan yazılıyorsa q yap!!!!!!!!!!!!! -->
