@@ -68,3 +68,12 @@ Ardından bu commitlere geri dönmek için
 > git checkout commit-id
 
 <!-- ! git log yapınca çıkanlardan sonra bir şeyler yazdırmıyor end RETURN falan yazılıyorsa q yap!!!!!!!!!!!!! -->
+
+
+Geri döndüğümüz comiti beğenirsek bu commitin kodlarıula yeniden commit alıyoruz.Bu sayede en son sürüm eski sürüm oluyor. 
+
+Eğer beğenmezsek
+
+> git checkout master 
+
+hangi branch te çalışıyorsak onun adını gireriz.
