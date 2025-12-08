@@ -27,3 +27,7 @@ her bir commit, o anki sürümünde olan değişikleri temsil eden mesaja ihtiya
 > git commit -m "mesaj"
 > git commit -m "first commit"
 > git commit -m "style.css animasyon eklendi"
+
+## ANLIK GİT DURUMUNU GÖRME
+
+> git status
