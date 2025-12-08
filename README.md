@@ -11,8 +11,22 @@
 >git init 
 
 ## GİT DOSYA DURUMLARI 
->Untracked
+
+> U-Untracked (Değişiklik takip edilmiyor)
+
 Takip edilmeyen dosya anlamına gelir, yapılan commitlerde(sürümlerde) bu dosya bulunmayacak 
+
+
+>A- Index Added (Değişiklik takipte)
+
+Bu dosyada yapılan değişikler şuan takibe alındı ve bir sonraki committe yüklenmiş olacak.
+
+
+>M-modified ( öNCEDEN TAKİP EDİLDİ AMA GÜNCELLENDİ)
+
+Bu dosya önceki committe mevcuttu fakat şuan içinde önceki commitlerde olmayan bazı değişiklikler var.
+
+
 
 ## GİT İLE DOSYALARI TAKİP ETMEK
 >git add dosya.html
