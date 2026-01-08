@@ -74,6 +74,20 @@ Geri döndüğümüz comiti beğenirsek bu commitin kodlarıula yeniden commit a
 
 Eğer beğenmezsek
 
-> git checkout master 
+> git revert commid-id
 
 hangi branch te çalışıyorsak onun adını gireriz.
+
+en sona dönmek istiyorsak
+> git checkout master
+
+
+<!-- !.................... -->
+## YENİ BİR DAL AÇMAK (BRANCH)
+
+
+
+## geri dödüğümüz commiti beğenmezsek bu commitin ID sini kullanarak
+ > git reset --hard commit-ıd
+ 
+ kullanırken dikkatli olmak lazım çünkü kendinden sonraki bütün sürümleri siler!!!!!!!!!
